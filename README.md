@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Mushran Ali 👋
 
-<!--
-**mushran-ali/mushran-ali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Microsoft Power Platform
 
-Here are some ideas to get you started:
+I'm a Software Developer focused on building business applications and automation solutions using Microsoft Power Platform.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies & Skills
+
+- Microsoft Power Apps
+- Power Automate
+- Microsoft Dataverse
+- Power Fx
+- SQL
+- C
+- Data Modeling
+
+### 🚀 What I'm Working On
+
+- Building business applications with Power Apps
+- Automating workflows with Power Automate
+- Designing and managing Dataverse solutions
+- Improving my software engineering and programming skills
+
+### 📌 Featured Project
+
+**Itinerary Builder – Power Apps**
+
+A business application for creating and managing day-wise travel itineraries, including destinations, hotels, activities, transfers, route details, and automated Word document generation.
+
+### 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/mushran-ali-84b801252/)
+- [Instagram](https://www.instagram.com/mushran.ali29/)

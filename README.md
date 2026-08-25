@@ -21,7 +21,7 @@ I'm a Software Developer focused on building business applications and automatio
 - Designing and managing Dataverse solutions
 - Improving my software engineering and programming skills
 
-### 📌 Featured Project
+### 📌 Current Project
 
 **Itinerary Builder – Power Apps**
 
